@@ -54,8 +54,8 @@ Correctness fixes, each with a reproduction and a regression test where the proj
 | **[sktime](https://github.com/sktime/sktime)** | A unified framework for machine learning with time series | 5 open |
 | **[gnuradio](https://github.com/gnuradio/gnuradio)** | QA test for the real-time scheduling bindings, and float-tolerance fixes for two numeric tests that compared approximations for bit equality | **4 merged** |
 | **[orangu](https://github.com/mnemosyne-systems/orangu)** | Advanced AI platform | **4 merged** |
+| **[pgmoneta_ext](https://github.com/pgmoneta/pgmoneta_ext)** | PostgreSQL extension for pgmoneta | **3 merged** · 1 open |
 | **[jabref](https://github.com/JabRef/jabref)** | Repaired fetcher tests that broke when upstream metadata services changed their responses | **3 merged** |
-| **[pgmoneta_ext](https://github.com/pgmoneta/pgmoneta_ext)** | PostgreSQL extension for pgmoneta | **3 merged** |
 
 </div>
 
