@@ -49,13 +49,13 @@ Correctness fixes, each with a reproduction and a regression test where the proj
 | **[vitess](https://github.com/vitessio/vitess)** | Integer `DIV` and `*` overflow bugs in the evaluation engine, checked against MySQL 8.4 | 11 open |
 | **[grass](https://github.com/OSGeo/grass)** | Null pointer dereference in the vector library, a null *function pointer* crash in `v.to.rast`, 64-bit cell counters, and unbounded environment growth in the runtime setup | **5 merged** · 4 open |
 | **[cisys](https://github.com/mnemosyne-systems/cisys)** | Modern Continuous Integration System | **8 merged** |
+| **[etcd](https://github.com/etcd-io/etcd)** | `etcdutl snapshot restore` left a half-written data dir behind on failure; plus tighter error assertions in lease tests | 6 open |
 | **[orangu](https://github.com/mnemosyne-systems/orangu)** | Advanced AI platform | **5 merged** |
 | **[pgmoneta_ext](https://github.com/pgmoneta/pgmoneta_ext)** | PostgreSQL extension for pgmoneta | **3 merged** · 2 open |
+| **[hiring-agent](https://github.com/interviewstreet/hiring-agent)** | AI agent to evaluate and score resumes. | 5 open |
 | **[sktime](https://github.com/sktime/sktime)** | A unified framework for machine learning with time series | 5 open |
 | **[gnuradio](https://github.com/gnuradio/gnuradio)** | QA test for the real-time scheduling bindings, and float-tolerance fixes for two numeric tests that compared approximations for bit equality | **4 merged** |
 | **[pgmoneta_mcp](https://github.com/pgmoneta/pgmoneta_mcp)** | The official MCP server for pgmoneta | 4 open |
-| **[jabref](https://github.com/JabRef/jabref)** | Repaired fetcher tests that broke when upstream metadata services changed their responses | **3 merged** |
-| **[IvorySQL](https://github.com/IvorySQL/IvorySQL)** | Found that a default `pg_upgrade` fails on Oracle-mode clusters with object types; reviews of Oracle-compatibility fixes | 3 open |
 
 </div>
 
