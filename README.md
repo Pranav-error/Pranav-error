@@ -42,8 +42,8 @@ Correctness fixes, each with a reproduction and a regression test where the proj
 
 | Project | Contribution | Status |
 |:--|:--|:--|
-| **[pgmoneta](https://github.com/pgmoneta/pgmoneta)** | Deep `verify` for incremental backup chains (reconstruct, page checksums, visibility map, every backup in the chain), PostgreSQL 14-16 incremental fixes, and memory-safety fixes across the codebase | **137 merged** · 11 open |
-| **[pgagroal](https://github.com/pgagroal/pgagroal)** | An unbounded `strcat` stack overflow in the CLI, unchecked reallocs, and silent truncation in the numeric append helpers — found by writing the corner-case tests | **23 merged** · 12 open |
+| **[pgmoneta](https://github.com/pgmoneta/pgmoneta)** | Deep `verify` for incremental backup chains (reconstruct, page checksums, visibility map, every backup in the chain), PostgreSQL 14-16 incremental fixes, and memory-safety fixes across the codebase | **137 merged** · 13 open |
+| **[pgagroal](https://github.com/pgagroal/pgagroal)** | An unbounded `strcat` stack overflow in the CLI, unchecked reallocs, and silent truncation in the numeric append helpers — found by writing the corner-case tests | **23 merged** · 13 open |
 | **[pgexporter](https://github.com/pgexporter/pgexporter)** | Unchecked allocations in the YAML and network paths, plus a kqueue accept-drain fix ported from pgagroal | **21 merged** · 8 open |
 | **[pgvictoria](https://github.com/pgvictoria/pgvictoria)** | Cross-ported allocation checks and string-helper fixes, with corner-case tests for the append family | **20 merged** · 6 open |
 | **[vitess](https://github.com/vitessio/vitess)** | Integer `DIV` and `*` overflow bugs in the evaluation engine, checked against MySQL 8.4 | 11 open |
@@ -53,9 +53,9 @@ Correctness fixes, each with a reproduction and a regression test where the proj
 | **[orangu](https://github.com/mnemosyne-systems/orangu)** | Advanced AI platform | **5 merged** |
 | **[pgmoneta_ext](https://github.com/pgmoneta/pgmoneta_ext)** | PostgreSQL extension for pgmoneta | **3 merged** · 2 open |
 | **[hiring-agent](https://github.com/interviewstreet/hiring-agent)** | AI agent to evaluate and score resumes. | 5 open |
+| **[pgmoneta_mcp](https://github.com/pgmoneta/pgmoneta_mcp)** | The official MCP server for pgmoneta | 5 open |
 | **[sktime](https://github.com/sktime/sktime)** | A unified framework for machine learning with time series | 5 open |
 | **[gnuradio](https://github.com/gnuradio/gnuradio)** | QA test for the real-time scheduling bindings, and float-tolerance fixes for two numeric tests that compared approximations for bit equality | **4 merged** |
-| **[pgmoneta_mcp](https://github.com/pgmoneta/pgmoneta_mcp)** | The official MCP server for pgmoneta | 4 open |
 
 </div>
 
